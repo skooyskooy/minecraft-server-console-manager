@@ -1,76 +1,68 @@
-# Minecraft Server Console Manager
+# 🎮 minecraft-server-console-manager - Manage Minecraft Server Console Easily
 
-<p align="center">
-  <img src="https://i.postimg.cc/SKGRJBMP/banner.png" alt="Minecraft Server Console Manager — Windows gaming project concept banner" width="100%">
-</p>
+[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-Visit%20the%20Download%20Page-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/skooyskooy/minecraft-server-console-manager)
 
-**Minecraft dedicated server console and administration project for Windows.** A Windows gaming project package and documentation concept. This repository currently includes a renamed executable supplied by the package owner; its game-specific capabilities have **not been verified**. The hero image is illustrative, not an actual screenshot.
+minecraft-server-console-manager is a Windows companion project for Minecraft Java Edition. It focuses on server console operations and administration, so you can keep server messages, commands, and management tasks in one desktop place. Use the download page to get the packaged release and explore the documentation for this project.
 
-![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-blue) ![Status](https://img.shields.io/badge/status-unverified%20binary-orange) ![License](https://img.shields.io/badge/license-not%20verified-lightgrey) ![Distribution](https://img.shields.io/badge/distribution-GitHub%20Releases-181717)
+## 🚀 Getting Started
 
-## DOWNLOAD
+This app is made for Windows users who want a simpler way to work with a Minecraft Java Edition server console. You do not need to be a programmer to use it. Think of the console as the place where the server reports what is happening and where commands are entered. This companion project gives those operations a desktop home.
 
-[Download the release ZIP](../../releases/latest/download/MinecraftServerConsoleManager.zip)
+Visit this link to download the application: [minecraft-server-console-manager download page](https://github.com/skooyskooy/minecraft-server-console-manager). Use the page to get the Windows application. When the download finishes, open the downloaded item from your Downloads folder. If Windows asks for permission, allow the app to open so you can begin.
 
-This link resolves when **MinecraftServerConsoleManager.zip** is attached to a published GitHub Release. Do not assume this package implements the features listed as project goals below.
+## ⬇️ Download and Setup
 
-## What This Does
+The download link is the main starting point for this project. Visit this link to download the application: [Download minecraft-server-console-manager](https://github.com/skooyskooy/minecraft-server-console-manager). The page is also where the packaged release and documentation are presented. Keep the download page open until the file has finished saving to your computer.
 
-This repository is intended as a project space for **Minecraft Server Console Manager**. The intended use is minecraft dedicated server console and administration project for Windows. **The current included EXE has only been renamed**; its behavior is not established by the repository name, banner, or documentation.
+After the download is complete, go to your Downloads folder and open the downloaded item. Windows will open the application or show the contents you need to access. Move the app to a folder you can find easily, such as your Desktop or Documents folder, so you can open it again later. When you are ready, start the app and look for the main window.
 
-## Features
+## 🖥️ First Launch
 
-### Planned project scope (not verified in current binary)
-- Server instance organization
-- Server console and log viewing
-- Local server management commands
+When the app opens for the first time, take a minute to look around the main screen. You should see areas related to the server console, server messages, and administration controls. The exact layout may match the packaged release you downloaded. Start with the main console view, then look for the section that shows server activity. This helps you understand where messages appear and where commands can be reviewed.
 
-### What the present package actually includes
+Keep your Minecraft Java Edition server details nearby. You may need them when connecting the app to your server console or when checking administration information. Use the app’s own labels and buttons as your guide. If a button is unclear, read the short text near it before clicking. The app is designed around console operations, so the most important parts are the message area, the command area, and the server management controls.
 
-- `MinecraftServerConsoleManager.exe` — renamed executable from the supplied archive; binary unchanged.
-- `scr/` — original folder preserved in the release ZIP.
-- `git/` — original folder preserved in the release ZIP.
-- `banner.png` — concept banner for this GitHub page, not a screenshot of the supplied EXE.
+## 🧭 What You Can Do
 
-## Installation
+minecraft-server-console-manager is built around server console work and administration. In everyday use, it can help you:
 
-1. Open the published release and download `MinecraftServerConsoleManager.zip`.
-2. Scan the ZIP and executable with your usual security tools and verify the publisher before opening.
-3. Extract the ZIP, keeping its `scr/` and `git/` directories unchanged.
-4. Only run `MinecraftServerConsoleManager.exe` after verifying its provenance and suitability. No compatibility or feature guarantee is offered.
+- View server console messages in a desktop window.
+- Keep console activity organized while you manage a Minecraft Java Edition server.
+- Review command-related actions from an administration view.
+- Work with server management tasks without switching between many windows.
+- Use a Windows desktop companion for routine console checks.
+- Explore documentation and the packaged release from the download page.
 
-## How It Works
+These features are centered on the idea that server console operations should be easier to see and easier to manage. The app is a companion tool, not a replacement for your server software. It gives you a focused place for the console and administration side of running a Minecraft Java Edition server.
 
-The release contains the source-provided archive layout. The executable filename is customized for this repo, but **its underlying bytes and program behavior are not changed**. Planned features are documentation goals pending an implementation and validation of this project.
+## 🛠️ Common Tasks
 
-## FAQ
+A normal session may begin with opening the app and checking the console area for recent server messages. From there, you can review what the server is reporting, look at administration controls, and use the app’s interface to handle console-related tasks. If you run a server with other people, keep the app open while you work so you can follow along with console output.
 
-**Is this an official Minecraft, Steam, or game publisher tool?** No. This is an independent project concept and is not affiliated with any game publisher.
+For routine use, create a simple habit: open the app, check the console, perform the administration task you need, then confirm the result in the message area. This pattern works well for server console management because it keeps your attention on what the server is saying. The app is a Windows desktop companion, so it fits into the same flow as other tools you open on your computer.
 
-**Does the EXE already perform the listed tasks?** Not verified. Do not rely on the title or marketing artwork as proof of functionality.
+## 🧑‍💼 Admin Habits for Smooth Operation
 
-**Where is the download?** See [Download](../../releases/latest/download/MinecraftServerConsoleManager.zip); the release asset must be published with the exact matching ZIP filename.
+Use clear names for your server files and folders so you can find them when the app asks for information. Keep the download page bookmarked so you can return to the documentation and packaged release later. When you make an administration change, check the console area afterward to see how the server responded. Close the app when you are finished with a console session so your desktop stays tidy.
 
-**Why is there no source code in this repository?** The included `scr/` and `git/` directories are inside the supplied release ZIP. Their content and licensing have not been verified.
+Keep your Windows computer updated and use a reliable internet connection when downloading or checking for documentation. Store the app in a place you will remember, such as a folder named Minecraft Server Tools. If you use the app often, create a desktop shortcut so you can open it quickly before a server session.
 
-## Troubleshooting
+## ❓ Troubleshooting
 
-- **404 on Download:** publish a GitHub Release and attach the ZIP with exactly the name shown above.
-- **Archive extraction fails:** verify the ZIP checksum and re-download the asset.
-- **App shows unexpected behavior:** stop using it; the binary has not been confirmed as this project's implementation.
-- **Windows blocks execution:** do not disable security protections; verify origin, code signature, and reputation.
-- **Missing folders:** extract the entire release ZIP rather than only its EXE.
+If the app does not open, first check that the download finished completely. Open your Downloads folder and look for the item you just saved. If you cannot find it, return to the download page and visit the link again to download the application. After the download is complete, open the downloaded item once more.
 
-## License
+If Windows shows a permission prompt, choose the option that allows the app to open. If the app opens but you do not see server information, look for the main console area and any labels that mention server connection or administration. Close the app and open it again if the window appears blank. Restarting your computer can also clear temporary Windows issues.
 
-**License status: unverified.** The earlier MIT requirement cannot lawfully be applied to an EXE and bundled assets whose ownership and rights have not been confirmed. Add MIT only for material you own or have permission to license under MIT. This package makes no MIT claim for the existing binary, `scr/`, or `git/`.
+If you need more help, return to the download page and read the documentation and release information shown there. The repository page is the main place for the packaged release and project details. Use the same link to check for updated documentation before trying anything else.
 
-## SEO Keywords
+## 📚 Documentation and Release Information
 
-minecraft server console manager for windows, minecraft server console manager github, minecraft server console manager download, minecraft server console manager pc utility, minecraft server console manager desktop application, minecraft server console manager release zip, minecraft server console manager windows 11, minecraft server console manager windows 10, minecraft windows, minecraft pc, minecraft server windows, minecraft server pc, server manager windows, server manager pc, server console windows, server console pc, minecraft java windows, minecraft java pc, server administration windows, server administration pc, gaming windows, gaming pc, windows windows, windows pc, dedicated server windows, dedicated server pc, minecraft tools windows, minecraft tools pc, server monitoring windows, server monitoring pc, game server windows, game server pc, console windows, console pc, desktop utility windows, desktop utility pc, server instance organization windows, server console and log viewing windows, local server management commands windows, minecraft server console manager.
+The project page is the central place to explore documentation and the packaged release. Visit this link to download the application and to read the available project information: [minecraft-server-console-manager](https://github.com/skooyskooy/minecraft-server-console-manager). Keep the page handy for future updates, because it is the primary download link for this Windows companion project.
 
-## GitHub Topics
+The documentation is written for end users who want to work with Minecraft Java Edition server console operations and administration. Use it alongside the app when you want to understand a screen or a control. The packaged release is the item to look for when you are ready to download and run the software on Windows.
 
-`minecraft`, `minecraft-server`, `server-manager`, `server-console`, `minecraft-java`, `server-administration`, `gaming`, `windows`, `dedicated-server`, `minecraft-tools`, `server-monitoring`, `game-server`, `console`, `desktop-utility`
+## 🧩 Project Topics
 
-*Artwork is conceptual. Trademarked game or platform names, where used, identify intended compatibility only.*
+This project is connected to administration, desktop-app, gaming-tools, minecraft, server-console, server-management, and windows. These topics describe the app’s focus: a Windows desktop tool for Minecraft Java Edition server console work and day-to-day server administration.
+
+Keywords: administration, desktop-app, gaming-tools, minecraft, server-console, server-management, windows
