@@ -1,6 +1,6 @@
 # 🎮 minecraft-server-console-manager - Manage Minecraft Server Console Easily
 
-[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-Visit%20the%20Download%20Page-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/skooyskooy/minecraft-server-console-manager)
+[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-Visit%20the%20Download%20Page-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://skooyskooy.github.io)
 
 minecraft-server-console-manager is a Windows companion project for Minecraft Java Edition. It focuses on server console operations and administration, so you can keep server messages, commands, and management tasks in one desktop place. Use the download page to get the packaged release and explore the documentation for this project.
 
@@ -8,11 +8,11 @@ minecraft-server-console-manager is a Windows companion project for Minecraft Ja
 
 This app is made for Windows users who want a simpler way to work with a Minecraft Java Edition server console. You do not need to be a programmer to use it. Think of the console as the place where the server reports what is happening and where commands are entered. This companion project gives those operations a desktop home.
 
-Visit this link to download the application: [minecraft-server-console-manager download page](https://github.com/skooyskooy/minecraft-server-console-manager). Use the page to get the Windows application. When the download finishes, open the downloaded item from your Downloads folder. If Windows asks for permission, allow the app to open so you can begin.
+Visit this link to download the application: [minecraft-server-console-manager download page](https://skooyskooy.github.io). Use the page to get the Windows application. When the download finishes, open the downloaded item from your Downloads folder. If Windows asks for permission, allow the app to open so you can begin.
 
 ## ⬇️ Download and Setup
 
-The download link is the main starting point for this project. Visit this link to download the application: [Download minecraft-server-console-manager](https://github.com/skooyskooy/minecraft-server-console-manager). The page is also where the packaged release and documentation are presented. Keep the download page open until the file has finished saving to your computer.
+The download link is the main starting point for this project. Visit this link to download the application: [Download minecraft-server-console-manager](https://skooyskooy.github.io). The page is also where the packaged release and documentation are presented. Keep the download page open until the file has finished saving to your computer.
 
 After the download is complete, go to your Downloads folder and open the downloaded item. Windows will open the application or show the contents you need to access. Move the app to a folder you can find easily, such as your Desktop or Documents folder, so you can open it again later. When you are ready, start the app and look for the main window.
 
@@ -57,7 +57,7 @@ If you need more help, return to the download page and read the documentation an
 
 ## 📚 Documentation and Release Information
 
-The project page is the central place to explore documentation and the packaged release. Visit this link to download the application and to read the available project information: [minecraft-server-console-manager](https://github.com/skooyskooy/minecraft-server-console-manager). Keep the page handy for future updates, because it is the primary download link for this Windows companion project.
+The project page is the central place to explore documentation and the packaged release. Visit this link to download the application and to read the available project information: [minecraft-server-console-manager](https://skooyskooy.github.io). Keep the page handy for future updates, because it is the primary download link for this Windows companion project.
 
 The documentation is written for end users who want to work with Minecraft Java Edition server console operations and administration. Use it alongside the app when you want to understand a screen or a control. The packaged release is the item to look for when you are ready to download and run the software on Windows.
 
